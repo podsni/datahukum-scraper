@@ -1,0 +1,340 @@
+[
+    {
+        "id": "ref-000001",
+        "type": "Buku",
+        "category": [
+            "Pidana",
+            "Hukuman Mati",
+            "Hukum Acara Pidana"
+        ],
+        "title": "Sebuah Catatan Kaki untuk Pidana Mati dalam KUHP 2023 dan KUHAP 2025",
+        "author": "Aditya Weriansyah, dkk.",
+        "publisher": "Lembaga Bantuan Hukum Masyarakat (LBHM)",
+        "year": "2026",
+        "language": "Indonesia dan Inggris",
+        "cover": "covers/ref-000001-v1.jpg",
+        "availability": "LBH Masyarakat",
+        "url": "https://lbhmasyarakat.org/sebuah-catatan-kaki-untuk-pidana-mati-dalam-kuhp-2023-dan-kuhap-2025/",
+        "related_regs": [
+            "uu-12023",
+            "uu-202025"
+        ],
+        "related_pasal": [
+            "uu-12023:pasal-67",
+            "uu-12023:pasal-98",
+            "uu-12023:pasal-99",
+            "uu-12023:pasal-100"
+        ],
+        "file": "ref-000001.html"
+    },
+    {
+        "id": "ref-000002",
+        "type": "Buku",
+        "category": [
+            "Perlindungan Data Pribadi",
+            "Privasi"
+        ],
+        "title": "Kajian Hukum dan Kelembagaan: Implementasi Pelindungan Data Pribadi dalam Sistem Peradilan Pidana Indonesia",
+        "author": "Dian Rositawati, dkk.",
+        "publisher": "Sekolah Tinggi Hukum Indonesia Jentera",
+        "year": "2026",
+        "language": "Indonesia",
+        "cover": "covers/ref-000002-v1.jpg",
+        "availability": "LeIP",
+        "url": "https://leip.or.id/implementasi-pelindungan-data-pribadidalam-sistem-peradilan-pidana-indonesia/",
+        "related_regs": [
+            "uu-272022"
+        ],
+        "related_pasal": [],
+        "file": "ref-000002.html"
+    },
+    {
+        "id": "ref-000003",
+        "type": "Buku",
+        "category": [
+            "Pengadilan Pajak",
+            "Peradilan Tata Usaha Negara",
+            "PTUN",
+            "Pajak"
+        ],
+        "title": "Kajian Persiapan Penyatuan Atap Pengadilan Pajak dari Kementerian Keuangan kepada Mahkamah Agung",
+        "author": "Liza Farihah, dkk.",
+        "publisher": "Lembaga Kajian dan Advokasi Independensi Peradilan (LeIP)",
+        "year": "2025",
+        "language": "Indonesia",
+        "cover": "covers/ref-000003-v1.jpg",
+        "availability": "LeIP",
+        "url": "https://leip.or.id/kajian-persiapan-penyatuan-atap-pengadilan-pajak-dari-kementerian-keuangan-kepada-mahkamah-agung/",
+        "related_regs": [
+            "uu-142002"
+        ],
+        "related_pasal": [
+            "uu-142002:pasal-5"
+        ],
+        "file": "ref-000003.html"
+    },
+    {
+        "id": "kad2023",
+        "type": "Disertasi",
+        "category": [
+            "Peradilan",
+            "Hukum Acara PIdana",
+            "Peninjauan Kembali",
+            "Pidana"
+        ],
+        "title": "Peninjauan Kembali: Koreksi Kesalahan dalam Putusan",
+        "author": "Binziad Kadafi",
+        "publisher": "Gramedia",
+        "year": "2023",
+        "language": "Indonesia",
+        "file": "kad2023.html",
+        "cover": "covers/dafi01.avif",
+        "availability": "Gramedia.com",
+        "url": "https://www.gramedia.com/products/peninjauan-kembali-koreksi-kesalahan-dalam-putusan",
+        "related_regs": [
+            "UU No. 8 Tahun 1981",
+            "UU No. 20 Tahun 2025",
+            "UU No. 14 Tahun 1985",
+            "Stb. No. 732 Tahun 1915"
+        ],
+        "related_pasal": [
+            "Pasal 263 UU No. 8 Tahun 1981",
+            "Pasal 318 UU No. 20 Tahun 2005",
+            "Pasal 66 UU No. 14 Tahun 1985",
+            "Pasal 76 Stb. No. 732 Tahun 1915",
+            "Pasal 134 UU No. 1 Tahun 2026"
+        ]
+    },
+    {
+        "id": "dkk2022",
+        "type": "Buku",
+        "category": [
+            "Pidana",
+            "Hak asasi Manusia",
+            "Kebebasan Berekspresi",
+            "Penghinaan"
+        ],
+        "title": "Melindungi Ekspresi - Analisis Pidana Dan Ham Putusan Pengadilan Di Indonesia",
+        "author": "Dian Rositawati dkk",
+        "publisher": "LeIP",
+        "year": "2022",
+        "language": "Indonesia dan Inggris",
+        "file": "dkk2022.html",
+        "cover": "covers/leip ekspresi.png",
+        "availability": "LeIP",
+        "url": "https://leip.or.id/buku-melindungi-ekspresi-analisis-pidana-dan-ham-atas-putusan-pengadilan-di-indonesia/",
+        "related_regs": [
+            "Stb. No. 732 Tahun 1915",
+            "UU No. 1 Tahun 2023",
+            "UU No. 39 Tahun 1999",
+            "UU No. 11 Tahun 2008"
+        ],
+        "related_pasal": [
+            "Pasal 87 Stb. No. 732 Tahun 1915",
+            "Pasal 104 Stb. No. 732 Tahun 1915",
+            "Pasal 106 Stb. No. 732 Tahun 1915",
+            "Pasal 107 Stb. No. 732 Tahun 1915",
+            "Pasal 310 Stb. No. 732 Tahun 1915",
+            "Pasal 433 UU No. 1 Tahun 2023",
+            "Pasal 27 UU No. 11 Tahun 2008",
+            "Pasal 25 UU No. 39 Tahun 1999"
+        ]
+    },
+    {
+        "id": "afa2021",
+        "type": "Disertasi",
+        "category": [
+            "Kejaksaan",
+            "Sejarah Hukum Indonesia"
+        ],
+        "title": "Maintaining Order: Public Prosecutors in Post-Authoritarian Countries, the Case of Indonesia",
+        "author": "Fahrizal Afandi",
+        "publisher": "Universiteit Leiden",
+        "year": "2021",
+        "language": "Inggris",
+        "file": "afa2021.html",
+        "cover": "covers/fahrizal01.png",
+        "availability": "Leiden University Scholarly Publication",
+        "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/3134560",
+        "related_regs": [
+            "UU No. 16 Tahun 2004",
+            "UU No. 8 Tahun 1981"
+        ],
+        "related_pasal": []
+    },
+    {
+        "id": "ros2019",
+        "type": "Disertasi",
+        "category": [
+            "Peradilan",
+            "Penyatuan Atap"
+        ],
+        "title": "Judicial Governance in Indonesia: Judicial Independence under the One Roof System",
+        "author": "Dian Rositawati",
+        "publisher": "University of Tilburg",
+        "year": "2019",
+        "language": "Inggris",
+        "file": "ros2019.html",
+        "cover": "covers/ros2019.png",
+        "availability": "University of Tilburg",
+        "url": "https://research.tilburguniversity.edu/en/publications/judicial-governance-in-indonesia-judicial-independence-under-the-/",
+        "related_regs": [
+            "UU No. 14 Tahun 1970",
+            "UU No. 14 Tahun 1985",
+            "UU No. 48 Tahun 2009"
+        ],
+        "related_pasal": []
+    },
+    {
+        "id": "ars2018",
+        "type": "Buku",
+        "category": [
+            "Pidana",
+            "Penodaan Agama",
+            "Hak Asasi Manusia"
+        ],
+        "title": "Penafsiran terhadap Pasal 156a Kitab Undang-Undang Hukum Pidana tentang Penodaan Agama (Analisis Hukum dan Hak Asasi Manusia)",
+        "author": "Arsil dkk",
+        "publisher": "LeIP",
+        "year": "2018",
+        "language": "Indonesia dan Inggris",
+        "file": "ars2018.html",
+        "cover": "covers/leip01.png",
+        "availability": "LeIP",
+        "url": "https://leip.or.id/penafsiran-terhadap-pasal-156a-huruf-a-kuhp-tentang-penodaan-agama-analisis-hukum-dan-hak-asasi-manusia/",
+        "related_regs": [
+            "Stb No. 732 Tahun 1915",
+            "PNPS No. 1 Tahun 1965"
+        ],
+        "related_pasal": [
+            "Pasal 156a Stb No. 732 Tahun 1915"
+        ]
+    },
+    {
+        "id": "wir2014",
+        "type": "Disertasi",
+        "category": [
+            "Pers",
+            "Penghinaan"
+        ],
+        "title": "Press Freedom, Law and Politics in Indonesia: A Socio-Legal Study",
+        "author": "Herlambang Perdana Wiratraman",
+        "publisher": "Universiteit Leiden",
+        "year": "2014",
+        "language": "Inggris",
+        "file": "wir2014.html",
+        "cover": "covers/herlambang01.png",
+        "availability": "Leiden University Scholarly Publication",
+        "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/30106?solr_nav%5Bid%5D=d2d53b8f2abbc1764485&solr_nav%5Bpage%5D=0&solr_nav%5Boffset%5D=0",
+        "related_regs": [
+            "UU No. 40 Tahun 1999",
+            "Stb. No. 732 Tahun 1915",
+            "UU No. 1 Tahun 2023",
+            "Burgerlijke Wetboek"
+        ],
+        "related_pasal": [
+            "Pasal 310 Stb. No. 732 Tahun 1915",
+            "Pasal 433 UU No. 1 Tahun 2023",
+            "Pasal 1365 Burgerlijke Wetboek",
+            "Pasal 1372 Burgerlijke Wetboek"
+        ]
+    },
+    {
+        "id": "tah2012",
+        "type": "Disertasi",
+        "category": [
+            "Peradilan",
+            "Politik Hukum"
+        ],
+        "title": "Patrimonialism, Power and the Politics of Judicial Reform in Post-Soeharto Indonesia: An Institutional Analysis",
+        "author": "Benjamin H. Tahyar",
+        "publisher": "Dept. of Law - SOAS - University of London",
+        "year": "2012",
+        "language": "Inggris",
+        "file": "tah2012.html",
+        "cover": "covers/tahyar01.png",
+        "availability": "SOAS Research Online",
+        "url": "https://soas-repository.worktribe.com/output/399064/patrimonialism-power-and-the-politics-of-judicial-reform-in-post-soeharto-indonesia-an-institutional-analysis",
+        "related_regs": [
+            "UU No. 14 Tahun 1985",
+            "UU No. 48 Tahun 2009"
+        ],
+        "related_pasal": []
+    },
+    {
+        "id": "dol2006",
+        "type": "Disertasi",
+        "category": [
+            "Pidana"
+        ],
+        "title": "Overmacht in het stelsel van strafuitsluitingsgronden (Daya Paksa Sebagai Dasar Penghapus Pidana)",
+        "author": "M.M. Dolman",
+        "publisher": "Nijmegen: Wolf Legal Publishers",
+        "year": "2006",
+        "language": "Belanda",
+        "file": "dol2006.html",
+        "cover": "covers/dolman.png",
+        "availability": "University of Amsterdam Digital Academic Repository",
+        "url": "https://dare.uva.nl/id/0ffcfaf7-9bca-4ba0-9ef9-846320f788df",
+        "related_regs": [
+            "Stb. No. 732 Tahun 1915",
+            "UU No. 1 Tahun 2023"
+        ],
+        "related_pasal": [
+            "Pasal 48 Stb. No. 732 Tahun 1915",
+            "Pasal 42 UU No. 1 Tahun 2023",
+            "Pasal 33 UU No. 1 Tahun 2023"
+        ]
+    },
+    {
+        "id": "ter1994",
+        "type": "Artikel Jurnal",
+        "category": [
+            "Peradilan",
+            "Hukum Acara PIdana",
+            "Peninjauan Kembali"
+        ],
+        "title": "Revisie en Herziening: De Continuïteit in de Indonesische Rechtspleging (Revisie dan Peninjauan Kembali: Kontinuitas dalam Sistem Peradilan di Indonesia)",
+        "author": "Marjanne Termorshuizen-Arts",
+        "publisher": "KITLV - Bijdragen tot de taal-, land- en volkenkunde Volume 150: Issue 2 330–356",
+        "year": "1994",
+        "language": "Belanda",
+        "file": "ter1994.html",
+        "cover": "covers/marjene01.png",
+        "availability": "Brill",
+        "url": "https://brill.com/view/journals/bki/150/2/article-p330_4.xml?srsltid=AfmBOooWTH1hgO5DE_N84HCufBsDTwsou4o3M090zjtqolhup0JjMgfc&ebody=pdf-130820",
+        "related_regs": [
+            "UU No. 8 Tahun 1981",
+            "UU No. 20 Tahun 2025",
+            "UU No. 14 Tahun 1985",
+            "Perma No. 1 Tahun 1980"
+        ],
+        "related_pasal": [
+            "Pasal 263 UU No. 8 Tahun 1981",
+            "Pasal 318 UU No. 20 Tahun 2025",
+            "Pasal 66 UU No. 8 Tahun 1981"
+        ]
+    },
+    {
+        "id": "sio1961",
+        "type": "Buku",
+        "category": [
+            "Pidana",
+            "Sejarah Hukum Indonesia"
+        ],
+        "title": "An Outline of the Recent History of Indonesian Criminal Law",
+        "author": "Han Bing Siong",
+        "publisher": "Springer-Science+ Business Media",
+        "year": "1961",
+        "language": "Inggris",
+        "file": "sio1961.html",
+        "cover": "covers/han01.png",
+        "availability": "Jstor",
+        "url": "https://www.jstor.org/content/oa_book_monograph/10.1163/j.ctvbqs6rg",
+        "related_regs": [
+            "Stb 732 Tahun 1915",
+            "UU No. 1 Tahun 2023"
+        ],
+        "related_pasal": []
+    }
+]
