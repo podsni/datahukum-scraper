@@ -221,6 +221,26 @@ def main():
     parse_pages.write_csv(records, os.path.join(HERE, "datahukum_ringkasan.csv"))
     with open(os.path.join(HERE, "hashes.json"), "w", encoding="utf-8") as f:
         json.dump(hashes, f, ensure_ascii=False, indent=1)
+    # catat halaman baru di manifest.csv (dipakai parse_pages untuk
+    # memetakan nama file -> URL asli; tanpanya URL subfolder seperti
+    # english/ dan belanda/ akan tercatat salah)
+    import csv as _csv
+    mp = os.path.join(HERE, "manifest.csv")
+    have = set()
+    if os.path.exists(mp):
+        with open(mp, encoding="utf-8") as f:
+            for row in _csv.reader(f):
+                if len(row) >= 2:
+                    have.add(row[1])
+    n_man = 0
+    with open(mp, "a", encoding="utf-8") as f:
+        for rel, fname in changed:
+            if fname not in have:
+                sz = os.path.getsize(os.path.join(PAGES, fname))
+                f.write(f"{rel},{fname},200,{sz}\n")
+                n_man += 1
+    if n_man:
+        print(f"  manifest.csv: +{n_man} entri baru")
 
     dt = time.time() - t0
     tot_pasal = sum(r.get("jumlah_pasal", 0) for r in records)

@@ -42,6 +42,10 @@ def clean_text(s):
     return s.strip()
 
 
+VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input",
+             "link", "meta", "param", "source", "track", "wbr"}
+
+
 class PageParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -77,13 +81,19 @@ class PageParser(HTMLParser):
 
     # ---------- parser events ----------
     def handle_starttag(self, tag, attrs):
-        self.depth += 1
         a = dict(attrs)
+        if tag == "meta" and a.get("name") == "description":
+            self.description = a.get("content", "")
+        if tag in VOID_TAGS:
+            # elemen void (<br>, <img>, <hr>, ...) tidak punya tag penutup:
+            # menaikkan depth untuk mereka menggeser semua pencocokan
+            # open_depth/close di bawahnya (pernah membuat teks_lengkap
+            # kosong pada 179 halaman yang banyak <br> di dalam maincontent).
+            return
+        self.depth += 1
         cls = a.get("class", "").split()
         if tag == "title":
             self.in_title = True
-        if tag == "meta" and a.get("name") == "description":
-            self.description = a.get("content", "")
         if tag == "script" and a.get("type") == "application/ld+json":
             self.in_ld = True
             self.ld_buf = ""
@@ -118,6 +128,11 @@ class PageParser(HTMLParser):
             if kind in cls and tag == "div":
                 self.flat_stack.append({"kind": kind, "open_depth": self.depth, "buf": []})
                 break
+
+    def handle_startendtag(self, tag, attrs):
+        if tag in VOID_TAGS:
+            return
+        super().handle_startendtag(tag, attrs)
 
     def handle_endtag(self, tag):
         # tutup div .uu-meta: berhenti menangkap teks meta

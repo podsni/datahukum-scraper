@@ -4,9 +4,13 @@ Script untuk mengunduh dan mem-parse seluruh data https://www.datahukum.com/ —
 direktori peraturan perundang-undangan Indonesia (naskah terkonsolidasi +
 catatan Putusan MK), oleh [LeIP](https://leip.or.id/).
 
-Dataset hasil scrape 2 Desember 2026: **1.006 peraturan, 71.962 pasal,
-55,8 juta karakter teks lengkap.** Status: 716 Berlaku, 279 Tidak berlaku,
-5 Inkonstitusional (Putusan MK). 93 peraturan punya catatan Putusan MK.
+Dataset hasil scrape 2 Desember 2026 (diperbarui malam yang sama):
+**1.006 peraturan, 71.963 pasal, 67,8 juta karakter teks lengkap.**
+Status: 717 Berlaku, 279 Tidak berlaku, 5 Inkonstitusional (Putusan MK).
+93 peraturan punya catatan Putusan MK.
+
+Dataset lengkap juga tersedia di Hugging Face (publik):
+https://huggingface.co/datasets/podsni/datahukum
 
 ## Isi repo
 
@@ -45,11 +49,12 @@ seminggu atau sebulan sekali sudah cukup.
 
 ## Dataset lengkap
 
-File `datahukum_peraturan.json` (195 MB, per pasal terstruktur + teks
+File `datahukum_peraturan.json` (207 MB, per pasal terstruktur + teks
 lengkap) dan arsip HTML mentah (`pages/`, 166 MB) **tidak ada di repo ini**
 karena GitHub membatasi satu file maksimal 100 MB. Paket lengkapnya
-(JSON + CSV + indeks + MK/SEMA/referensi + HTML mentah, ZIP 44 MB) ada di
-[Releases](../../releases) repo ini.
+(JSON + CSV + indeks + MK/SEMA/referensi + HTML mentah, ZIP ~52 MB) ada di
+[Releases](../../releases) repo ini, dan datasetnya (JSON + CSV + indeks)
+juga ada di Hugging Face: https://huggingface.co/datasets/podsni/datahukum
 
 ## Catatan
 
